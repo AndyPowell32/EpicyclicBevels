@@ -1,0 +1,6 @@
+{
+  "name": "Conical Bevel Rolling",
+  "description": "An interactive animated technical drawing of a bevel gear rolling around another bevel gear with live spherical kinematics, pitch cones, and locus trace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
