@@ -165,48 +165,13 @@ export const BevelViewport: React.FC = () => {
         </div>
       )}
 
-      <header
-        className={`fixed top-4 left-4 z-10 max-w-xl rounded-xl border px-4 py-3 pointer-events-auto shadow-xs ${titleCardClass}`}
+      <h1
+        className={`fixed top-4 left-5 z-10 pointer-events-none select-none font-display text-lg sm:text-xl font-semibold tracking-tight ${
+          isDark ? 'text-slate-100' : 'text-slate-900'
+        }`}
       >
-        <h1 className="font-display text-base sm:text-lg font-semibold tracking-tight leading-snug">
-          Compound Bevel Rolling
-        </h1>
-        <div className={`mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs ${subTextClass}`}>
-          <span className="tabular-nums">
-            Pair 1 {kin.teeth1}:{kin.teeth2} ({kin.rollingPosition === 'inside' ? 'Inside' : 'Outside'})
-          </span>
-          <span aria-hidden="true">·</span>
-          <span className="tabular-nums">
-            Pair 2 {kin.teeth3}:{kin.teeth4} ({kin.driverPosition === 'outside' ? 'Outside' : 'Inside'} ·{' '}
-            {kin.outputPosition === 'bottom' ? 'Bottom' : 'Top'})
-          </span>
-          <span aria-hidden="true">·</span>
-          <span className="tabular-nums">
-            {kin.fixedLink === 'sun'
-              ? 'Fixed Sun'
-              : kin.fixedLink === 'carrier'
-                ? 'Fixed Carrier'
-                : 'Fixed Planet'}
-          </span>
-          <span aria-hidden="true">·</span>
-          <span className="tabular-nums">90° Equal Pitch</span>
-        </div>
-        <div className="mt-1.5 flex flex-wrap items-center gap-2 text-xs font-mono tabular-nums">
-          <span>φ {snapshot.phiDeg.toFixed(1)}°</span>
-          <span aria-hidden="true" className={subTextClass}>
-            /
-          </span>
-          <span>θ₂ {snapshot.theta2Deg.toFixed(1)}°</span>
-          <span aria-hidden="true" className={subTextClass}>
-            /
-          </span>
-          <span>θ₄ {snapshot.theta4Deg.toFixed(1)}°</span>
-          <span aria-hidden="true" className={subTextClass}>
-            ·
-          </span>
-          <span className={`font-sans ${subTextClass}`}>Drag to tilt 3D · Scroll to zoom</span>
-        </div>
-      </header>
+        Epicyclic Bevel Gears
+      </h1>
 
       {showDerivation && (
         <RatioDerivationCard
